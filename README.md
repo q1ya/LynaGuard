@@ -1,5 +1,6 @@
 <div align="center">
-
+<img src="assets/preview.png" width="100%">
+<br>
 <pre>
     __                      ______                      __
    / /_  ______  ____ _    / ____/_  ______ ___________/ /
